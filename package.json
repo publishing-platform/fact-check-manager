@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@publishing-platform/publishing-platform-publishing-components": "^0.10.0",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "rollup": "^4.67.5"    
   },
   "devDependencies": {
